@@ -45,3 +45,6 @@ end
 if #modules > 0 then
     EUI.RegisterPlugin(addonName, { label = "Pariah Tweaks", modules = modules })
 end
+
+-- On Xlibris's shelf when that addon is there. The options stay in EllesmereUI's window.
+if Xlibris and Xlibris.Register then Xlibris.Register(addonName, { open = function() addon.Open() end }) end

@@ -6,9 +6,12 @@
 ## Category: Miscellaneous
 ## IconTexture: Interface\AddOns\EllesmereUI\media\eg-logo.tga
 ## Dependencies: EllesmereUI
-## OptionalDeps: EllesmereUINameplates, EllesmereUIBags, EllesmereUIActionBars
+## OptionalDeps: Xlibris, EllesmereUINameplates, EllesmereUIBags, EllesmereUIActionBars
 ## SavedVariables: EUIPariahDB
 ## SavedVariablesPerCharacter: EUIPariahCharDB
+## X-Xlibris: module
+## X-Xlibris-Accent: 0CD29F
+## X-Xlibris-Slash: /pariah
 
 Core\Core.lua
 Core\Rows.lua
