@@ -1,5 +1,6 @@
 ## Interface: 16001
-## Title: EUI Pariah
+## Title: |cff7ba7e6Xlibris|r EUI Pariah
+## Group: Xlibris
 ## Notes: Extra features for EllesmereUI: DoT projection, bag sort locks, nameplate tweaks, rep bar text.
 ## Author: Xpariah
 ## Version: 1.0.0
